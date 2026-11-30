@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114031814159241216"
+      ],
+      "media_source_tweet_id": [
+        "2114033138301100140"
+      ]
+    },
+    "author_id": "1684269091849404416",
+    "conversation_id": "2114300701404975418",
+    "created_at": "2026-10-25T10:19:03.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T11:19:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114300701404975418"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1671938049331146753",
+          "start": 3,
+          "username": "senshi_real"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/lVMRGK8wKp",
+          "end": 80,
+          "expanded_url": "https://x.com/senshi_real/status/2114033138301100140/video/1",
+          "media_key": "13_2114031814159241216",
+          "start": 57,
+          "url": "https://t.co/lVMRGK8wKp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114300701404975418",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2114031814159241216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1605
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114033138301100140",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @senshi_real: evento canônico na vida de toda criança https://t.co/lVMRGK8wKp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8874,
+        "height": 720,
+        "media_key": "13_2114031814159241216",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114031814159241216/img/WJuslgf3H91Drw8i.jpg",
+        "public_metrics": {
+          "view_count": 40952
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114031814159241216/vid/avc1/320x320/O8SdtTblokAremxb.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114031814159241216/vid/avc1/540x540/anPfffjE6AHzRDCQ.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114031814159241216/vid/avc1/720x720/nGNrH6wIZzKiF5tl.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114031814159241216/pl/ukmH2n6zJ8MOrEFv.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114031814159241216"
+          ],
+          "media_source_tweet_id": [
+            "2114033138301100140"
+          ]
+        },
+        "author_id": "1684269091849404416",
+        "conversation_id": "2114300701404975418",
+        "created_at": "2026-10-25T10:19:03.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T11:19:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114300701404975418"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1671938049331146753",
+              "start": 3,
+              "username": "senshi_real"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lVMRGK8wKp",
+              "end": 80,
+              "expanded_url": "https://x.com/senshi_real/status/2114033138301100140/video/1",
+              "media_key": "13_2114031814159241216",
+              "start": 57,
+              "url": "https://t.co/lVMRGK8wKp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114300701404975418",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2114031814159241216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1605
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114033138301100140",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @senshi_real: evento canônico na vida de toda criança https://t.co/lVMRGK8wKp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114031814159241216"
+          ]
+        },
+        "author_id": "1671938049331146753",
+        "conversation_id": "2114033138301100140",
+        "created_at": "2026-10-24T16:35:51.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T17:35:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114033138301100140"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lVMRGK8wKp",
+              "end": 63,
+              "expanded_url": "https://x.com/senshi_real/status/2114033138301100140/video/1",
+              "media_key": "13_2114031814159241216",
+              "start": 40,
+              "url": "https://t.co/lVMRGK8wKp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114033138301100140",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2114031814159241216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 868,
+          "impression_count": 71196,
+          "like_count": 13238,
+          "quote_count": 10,
+          "reply_count": 20,
+          "retweet_count": 1605
+        },
+        "reply_settings": "everyone",
+        "text": "evento canônico na vida de toda criança https://t.co/lVMRGK8wKp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T18:27:14.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "IE",
+              "full_name": "Ireland",
+              "geo": {
+                "coordinates": [
+                  -8.0,
+                  53.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "烟鬼一条/主人@Repeta8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 7,
+                "username": "Repeta8964"
+              }
+            ]
+          }
+        },
+        "id": "1684269091849404416",
+        "is_identity_verified": false,
+        "location": "我爱你",
+        "most_recent_tweet_id": "2114300701404975418",
+        "name": "网友小黄",
+        "pinned_tweet_id": "2114002866046398968",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684269091849404416/1775462503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113615534143176704/TS3M8TMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 902,
+          "following_count": 941,
+          "like_count": 16992,
+          "listed_count": 0,
+          "media_count": 1167,
+          "tweet_count": 10563
+        },
+        "url": "",
+        "username": "1212s1212bs1242",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-22T17:48:02.000Z",
+        "description": "olá sou amigável, sigam-me os bons!!  || memes todos os dias || conta secundária 👉 @zSenshi_sama",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 83,
+                "username": "zSenshi_sama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/lucas.senshi",
+                "end": 23,
+                "expanded_url": "http://instagram.com/lucas.senshi",
+                "start": 0,
+                "url": "https://t.co/gqBwZ2K5Zf"
+              }
+            ]
+          }
+        },
+        "id": "1671938049331146753",
+        "is_identity_verified": false,
+        "location": "atrás de você",
+        "most_recent_tweet_id": "2114225801918894272",
+        "name": "senshi",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1671938049331146753/1789318005",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1844879160637825028/OUyl9SO0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137878,
+          "following_count": 30753,
+          "like_count": 276307,
+          "listed_count": 101,
+          "media_count": 10998,
+          "tweet_count": 129903
+        },
+        "url": "https://t.co/gqBwZ2K5Zf",
+        "username": "senshi_real",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

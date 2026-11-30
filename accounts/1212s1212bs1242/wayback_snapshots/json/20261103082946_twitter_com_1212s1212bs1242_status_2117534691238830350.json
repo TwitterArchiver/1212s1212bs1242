@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117534648955990016",
+        "3_2117534667993931776"
+      ]
+    },
+    "author_id": "1684269091849404416",
+    "conversation_id": "2117534691238830350",
+    "created_at": "2026-11-03T08:29:46.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T09:29:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117534691238830350"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/hY5sfpQc7E",
+          "end": 34,
+          "expanded_url": "https://x.com/1212s1212bs1242/status/2117534691238830350/photo/1",
+          "media_key": "3_2117534648955990016",
+          "start": 11,
+          "url": "https://t.co/hY5sfpQc7E"
+        },
+        {
+          "display_url": "pic.x.com/hY5sfpQc7E",
+          "end": 34,
+          "expanded_url": "https://x.com/1212s1212bs1242/status/2117534691238830350/photo/1",
+          "media_key": "3_2117534667993931776",
+          "start": 11,
+          "url": "https://t.co/hY5sfpQc7E"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117534691238830350",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117534648955990016"
+      },
+      {
+        "media_key": "3_2117534667993931776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "五条悟老师我还记得你 https://t.co/hY5sfpQc7E"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4080,
+        "media_key": "3_2117534648955990016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWL-i0aacAAMkaj.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3648,
+        "media_key": "3_2117534667993931776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWL-j7VaYAApjVT.jpg",
+        "width": 2736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117534648955990016",
+            "3_2117534667993931776"
+          ]
+        },
+        "author_id": "1684269091849404416",
+        "conversation_id": "2117534691238830350",
+        "created_at": "2026-11-03T08:29:46.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T09:29:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117534691238830350"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hY5sfpQc7E",
+              "end": 34,
+              "expanded_url": "https://x.com/1212s1212bs1242/status/2117534691238830350/photo/1",
+              "media_key": "3_2117534648955990016",
+              "start": 11,
+              "url": "https://t.co/hY5sfpQc7E"
+            },
+            {
+              "display_url": "pic.x.com/hY5sfpQc7E",
+              "end": 34,
+              "expanded_url": "https://x.com/1212s1212bs1242/status/2117534691238830350/photo/1",
+              "media_key": "3_2117534667993931776",
+              "start": 11,
+              "url": "https://t.co/hY5sfpQc7E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117534691238830350",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117534648955990016"
+          },
+          {
+            "media_key": "3_2117534667993931776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "五条悟老师我还记得你 https://t.co/hY5sfpQc7E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T18:27:14.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "IE",
+              "full_name": "Ireland",
+              "geo": {
+                "coordinates": [
+                  -8.0,
+                  53.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "烟鬼一条/主人@Repeta8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 7,
+                "username": "Repeta8964"
+              }
+            ]
+          }
+        },
+        "id": "1684269091849404416",
+        "is_identity_verified": false,
+        "location": "我爱你",
+        "most_recent_tweet_id": "2117534691238830350",
+        "name": "网友小黄",
+        "pinned_tweet_id": "2114002866046398968",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684269091849404416/1775462503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113615534143176704/TS3M8TMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 893,
+          "following_count": 933,
+          "like_count": 16992,
+          "listed_count": 0,
+          "media_count": 1178,
+          "tweet_count": 10559
+        },
+        "url": "",
+        "username": "1212s1212bs1242",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

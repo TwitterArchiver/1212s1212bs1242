@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1684269091849404416",
+    "conversation_id": "2114298837867335976",
+    "created_at": "2026-10-25T10:11:39.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T11:11:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114298837867335976"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1244165503326621700",
+          "start": 3,
+          "username": "thoxayrap"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114298837867335976",
+    "lang": "vi",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114217203847635291",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @thoxayrap: làm ướt bằng pussy juice ở 1 phần filter điếu thuốc, chứ nghĩ sao lại nhét điếu thuốc vào lồn cục cưng tao chứ, thuốc ướt rồ…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684269091849404416",
+        "conversation_id": "2114298837867335976",
+        "created_at": "2026-10-25T10:11:39.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T11:11:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114298837867335976"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1244165503326621700",
+              "start": 3,
+              "username": "thoxayrap"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114298837867335976",
+        "lang": "vi",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114217203847635291",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @thoxayrap: làm ướt bằng pussy juice ở 1 phần filter điếu thuốc, chứ nghĩ sao lại nhét điếu thuốc vào lồn cục cưng tao chứ, thuốc ướt rồ…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1244165503326621700",
+        "conversation_id": "2113642408726737205",
+        "created_at": "2026-10-25T04:47:16.000Z",
+        "display_text_range": [
+          0,
+          226
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:47:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114217203847635291"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114217203847635291",
+        "in_reply_to_user_id": "1244165503326621700",
+        "lang": "vi",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 19638,
+          "like_count": 368,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113642408726737205",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "làm ướt bằng pussy juice ở 1 phần filter điếu thuốc, chứ nghĩ sao lại nhét điếu thuốc vào lồn cục cưng tao chứ, thuốc ướt rồi sao hút, nếu có bdsm cũng là tao bị đánh nè dcm, tao chỉ có đút tay với lưỡi vô lồn bạn gái thôi nhé"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T18:27:14.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "IE",
+              "full_name": "Ireland",
+              "geo": {
+                "coordinates": [
+                  -8.0,
+                  53.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "烟鬼一条/主人@Repeta8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 7,
+                "username": "Repeta8964"
+              }
+            ]
+          }
+        },
+        "id": "1684269091849404416",
+        "is_identity_verified": false,
+        "location": "我爱你",
+        "most_recent_tweet_id": "2114298837867335976",
+        "name": "网友小黄",
+        "pinned_tweet_id": "2114002866046398968",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684269091849404416/1775462503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113615534143176704/TS3M8TMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 902,
+          "following_count": 941,
+          "like_count": 16991,
+          "listed_count": 0,
+          "media_count": 1167,
+          "tweet_count": 10561
+        },
+        "url": "",
+        "username": "1212s1212bs1242",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-29T07:32:35.000Z",
+        "description": "📍Les🌈 | 1 | Virgo | she/her | 170cm_03            \n     Người đẹp sống 🐶, Ngày sống đêm ⚡️\n Love my girlfriend, love women; The men should leave",
+        "id": "1244165503326621700",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114217203847635291",
+        "name": "M 🚬",
+        "pinned_tweet_id": "2094703234237784503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1244165503326621700/1790047531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112111878822596608/Xrgx-OgV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2158,
+          "following_count": 10,
+          "like_count": 84,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 117
+        },
+        "url": "",
+        "username": "thoxayrap",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

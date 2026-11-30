@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1684269091849404416",
+    "conversation_id": "2114358045958693361",
+    "created_at": "2026-10-25T14:06:55.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T15:06:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114358045958693361"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1888055684639637505",
+          "start": 3,
+          "username": "gDUwOxBnpl54764"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114358045958693361",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 528
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114219905574908335",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gDUwOxBnpl54764: 共産党宣言を読了しました。\n\n作品自体は素晴らしかったです。\nただ残念ながら、共産主義者のクリエイティブ意識は日本に比べてずっと低いと言わざるを得ません。\n\nなぜ公式スピンオフのパロディ「ドキドキ♡第一インターナショナル学園」を出してく…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684269091849404416",
+        "conversation_id": "2114358045958693361",
+        "created_at": "2026-10-25T14:06:55.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T15:06:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114358045958693361"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1888055684639637505",
+              "start": 3,
+              "username": "gDUwOxBnpl54764"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114358045958693361",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 528
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114219905574908335",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gDUwOxBnpl54764: 共産党宣言を読了しました。\n\n作品自体は素晴らしかったです。\nただ残念ながら、共産主義者のクリエイティブ意識は日本に比べてずっと低いと言わざるを得ません。\n\nなぜ公式スピンオフのパロディ「ドキドキ♡第一インターナショナル学園」を出してく…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888055684639637505",
+        "conversation_id": "2114219905574908335",
+        "created_at": "2026-10-25T04:58:00.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:58:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114219905574908335"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114219905574908335",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 344,
+          "impression_count": 96055,
+          "like_count": 3392,
+          "quote_count": 38,
+          "reply_count": 48,
+          "retweet_count": 528
+        },
+        "reply_settings": "everyone",
+        "text": "共産党宣言を読了しました。\n\n作品自体は素晴らしかったです。\nただ残念ながら、共産主義者のクリエイティブ意識は日本に比べてずっと低いと言わざるを得ません。\n\nなぜ公式スピンオフのパロディ「ドキドキ♡第一インターナショナル学園」を出してくれないのですか？\n\n共産主義の未来が心配です。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T18:27:14.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "IE",
+              "full_name": "Ireland",
+              "geo": {
+                "coordinates": [
+                  -8.0,
+                  53.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "烟鬼一条/主人@Repeta8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 7,
+                "username": "Repeta8964"
+              }
+            ]
+          }
+        },
+        "id": "1684269091849404416",
+        "is_identity_verified": false,
+        "location": "我爱你",
+        "most_recent_tweet_id": "2114358045958693361",
+        "name": "网友小黄",
+        "pinned_tweet_id": "2114002866046398968",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684269091849404416/1775462503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113615534143176704/TS3M8TMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 902,
+          "following_count": 0,
+          "like_count": 16991,
+          "listed_count": 0,
+          "media_count": 1167,
+          "tweet_count": 10565
+        },
+        "url": "",
+        "username": "1212s1212bs1242",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T02:42:26.000Z",
+        "description": "OASIS КИНО talking heads AC/DC\n有限会社キヴォトス全裸中年男性保護理解促進センター代表\nブルアカ/アクナイ\nアツコ、オトギ、カヨコ、ミサキ\nアリウス派\nサリア、サイレンス、イフリータ、リスカム、フランカ、ズィマー、イースチナ、グム\n鍵垢→@gensoku_ren",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 146,
+                "start": 134,
+                "username": "gensoku_ren"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "north.rip/kasoku_ren",
+                "end": 23,
+                "expanded_url": "https://north.rip/kasoku_ren",
+                "start": 0,
+                "url": "https://t.co/DFSGsvEOCq"
+              }
+            ]
+          }
+        },
+        "id": "1888055684639637505",
+        "is_identity_verified": false,
+        "location": "マンチェスター",
+        "most_recent_tweet_id": "2114357849518493816",
+        "name": "加速ren",
+        "pinned_tweet_id": "2113967015866323214",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888055684639637505/1788230167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1888056063980879874/e3fVGLZK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 3263,
+          "like_count": 115398,
+          "listed_count": 0,
+          "media_count": 350,
+          "tweet_count": 74658
+        },
+        "url": "https://t.co/DFSGsvEOCq",
+        "username": "gDUwOxBnpl54764",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

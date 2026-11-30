@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117564722178650112"
+      ],
+      "media_source_tweet_id": [
+        "2117564733377384670"
+      ]
+    },
+    "author_id": "1684269091849404416",
+    "conversation_id": "2117591294231134311",
+    "created_at": "2026-11-03T12:14:42.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T13:14:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117591294231134311"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2041131314892419072",
+          "start": 3,
+          "username": "KusayuCams"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tuSCVcSWaj",
+          "end": 107,
+          "expanded_url": "https://x.com/KusayuCams/status/2117564733377384670/photo/1",
+          "media_key": "3_2117564722178650112",
+          "start": 84,
+          "url": "https://t.co/tuSCVcSWaj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117591294231134311",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117564722178650112"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117564733377384670",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KusayuCams: 看起來很乖的弟弟♡\n要不要來求一個只屬於你的女僕姐姐？\n\n姐姐今天特地打扮好了哦～\n不聽話的話，可是要接受特別的懲罰呢 ฅ՞•ﻌ•՞ฅ https://t.co/tuSCVcSWaj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1448,
+        "media_key": "3_2117564722178650112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMZ5T5bcAAMysd.jpg",
+        "width": 1086
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117564722178650112"
+          ],
+          "media_source_tweet_id": [
+            "2117564733377384670"
+          ]
+        },
+        "author_id": "1684269091849404416",
+        "conversation_id": "2117591294231134311",
+        "created_at": "2026-11-03T12:14:42.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:14:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117591294231134311"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2041131314892419072",
+              "start": 3,
+              "username": "KusayuCams"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tuSCVcSWaj",
+              "end": 107,
+              "expanded_url": "https://x.com/KusayuCams/status/2117564733377384670/photo/1",
+              "media_key": "3_2117564722178650112",
+              "start": 84,
+              "url": "https://t.co/tuSCVcSWaj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117591294231134311",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117564722178650112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117564733377384670",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KusayuCams: 看起來很乖的弟弟♡\n要不要來求一個只屬於你的女僕姐姐？\n\n姐姐今天特地打扮好了哦～\n不聽話的話，可是要接受特別的懲罰呢 ฅ՞•ﻌ•՞ฅ https://t.co/tuSCVcSWaj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117564722178650112"
+          ]
+        },
+        "author_id": "2041131314892419072",
+        "conversation_id": "2117564733377384670",
+        "created_at": "2026-11-03T10:29:09.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T11:29:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117564733377384670"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tuSCVcSWaj",
+              "end": 91,
+              "expanded_url": "https://x.com/KusayuCams/status/2117564733377384670/photo/1",
+              "media_key": "3_2117564722178650112",
+              "start": 68,
+              "url": "https://t.co/tuSCVcSWaj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117564733377384670",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117564722178650112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 438,
+          "like_count": 18,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "看起來很乖的弟弟♡\n要不要來求一個只屬於你的女僕姐姐？\n\n姐姐今天特地打扮好了哦～\n不聽話的話，可是要接受特別的懲罰呢 ฅ՞•ﻌ•՞ฅ https://t.co/tuSCVcSWaj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T18:27:14.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "IE",
+              "full_name": "Ireland",
+              "geo": {
+                "coordinates": [
+                  -8.0,
+                  53.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "烟鬼一条/主人@Repeta8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 7,
+                "username": "Repeta8964"
+              }
+            ]
+          }
+        },
+        "id": "1684269091849404416",
+        "is_identity_verified": false,
+        "location": "我爱你",
+        "most_recent_tweet_id": "2117591294231134311",
+        "name": "网友小黄",
+        "pinned_tweet_id": "2114002866046398968",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684269091849404416/1775462503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113615534143176704/TS3M8TMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 893,
+          "following_count": 933,
+          "like_count": 17016,
+          "listed_count": 0,
+          "media_count": 1179,
+          "tweet_count": 10561
+        },
+        "url": "",
+        "username": "1212s1212bs1242",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T12:30:30.000Z",
+        "description": "我最大的愛好就是認爹日本人，無論男女，上至百歲老人，下至三歲孩童，每一個都是我命中注定想認的爹。\n我叫張雨綺，山東濟寧人，實名上網反中共，家人任職於市紀委和市法院，以往不過是年少無知被中共洗腦才使得我認賊作父母，我甚是羞愧難當。",
+        "id": "2041131314892419072",
+        "is_identity_verified": false,
+        "location": "Hyogo-ken, Japan",
+        "most_recent_tweet_id": "2117588000985190598",
+        "name": "ぱいもんもん🤍Paimonmon",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041131314892419072/1791353894",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107715237348831232/--oTXADi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 80,
+          "like_count": 5605,
+          "listed_count": 2,
+          "media_count": 118,
+          "tweet_count": 1354
+        },
+        "url": "",
+        "username": "KusayuCams",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

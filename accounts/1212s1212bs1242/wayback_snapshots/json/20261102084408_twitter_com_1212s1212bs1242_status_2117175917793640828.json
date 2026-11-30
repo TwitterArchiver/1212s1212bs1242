@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117175568206835712",
+        "3_2117175601773924353",
+        "13_2117175660775170048",
+        "3_2117175906691391489"
+      ]
+    },
+    "author_id": "1684269091849404416",
+    "conversation_id": "2117175917793640828",
+    "created_at": "2026-11-02T08:44:08.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T09:44:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117175917793640828"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/viN1aB8NP2",
+          "end": 28,
+          "expanded_url": "https://x.com/1212s1212bs1242/status/2117175917793640828/video/1",
+          "media_key": "3_2117175568206835712",
+          "start": 5,
+          "url": "https://t.co/viN1aB8NP2"
+        },
+        {
+          "display_url": "pic.x.com/viN1aB8NP2",
+          "end": 28,
+          "expanded_url": "https://x.com/1212s1212bs1242/status/2117175917793640828/video/1",
+          "media_key": "3_2117175601773924353",
+          "start": 5,
+          "url": "https://t.co/viN1aB8NP2"
+        },
+        {
+          "display_url": "pic.x.com/viN1aB8NP2",
+          "end": 28,
+          "expanded_url": "https://x.com/1212s1212bs1242/status/2117175917793640828/video/1",
+          "media_key": "13_2117175660775170048",
+          "start": 5,
+          "url": "https://t.co/viN1aB8NP2"
+        },
+        {
+          "display_url": "pic.x.com/viN1aB8NP2",
+          "end": 28,
+          "expanded_url": "https://x.com/1212s1212bs1242/status/2117175917793640828/video/1",
+          "media_key": "3_2117175906691391489",
+          "start": 5,
+          "url": "https://t.co/viN1aB8NP2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117175917793640828",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117175568206835712"
+      },
+      {
+        "media_key": "3_2117175601773924353"
+      },
+      {
+        "media_key": "13_2117175660775170048"
+      },
+      {
+        "media_key": "3_2117175906691391489"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "孤高之人 https://t.co/viN1aB8NP2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4080,
+        "media_key": "3_2117175568206835712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWG39kYasAANEfY.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4080,
+        "media_key": "3_2117175601773924353",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWG3_hbb0AEa4pB.jpg",
+        "width": 3072
+      },
+      {
+        "duration_ms": 48943,
+        "height": 1280,
+        "media_key": "13_2117175660775170048",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117175660775170048/img/Tv3f_hC7HQ6cM9Yr.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117175660775170048/vid/avc1/320x568/uOnZMtrz5jRMljH0.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117175660775170048/vid/avc1/480x852/fy17LEPPltBffGVd.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117175660775170048/vid/avc1/720x1280/4WbaImCWl9sO18u9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117175660775170048/pl/WETwkYXNOlhPWxMd.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2117175906691391489",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWG4RRVbIAE248Z.jpg",
+        "width": 964
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117175568206835712",
+            "3_2117175601773924353",
+            "13_2117175660775170048",
+            "3_2117175906691391489"
+          ]
+        },
+        "author_id": "1684269091849404416",
+        "conversation_id": "2117175917793640828",
+        "created_at": "2026-11-02T08:44:08.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T09:44:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117175917793640828"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/viN1aB8NP2",
+              "end": 28,
+              "expanded_url": "https://x.com/1212s1212bs1242/status/2117175917793640828/video/1",
+              "media_key": "3_2117175568206835712",
+              "start": 5,
+              "url": "https://t.co/viN1aB8NP2"
+            },
+            {
+              "display_url": "pic.x.com/viN1aB8NP2",
+              "end": 28,
+              "expanded_url": "https://x.com/1212s1212bs1242/status/2117175917793640828/video/1",
+              "media_key": "3_2117175601773924353",
+              "start": 5,
+              "url": "https://t.co/viN1aB8NP2"
+            },
+            {
+              "display_url": "pic.x.com/viN1aB8NP2",
+              "end": 28,
+              "expanded_url": "https://x.com/1212s1212bs1242/status/2117175917793640828/video/1",
+              "media_key": "13_2117175660775170048",
+              "start": 5,
+              "url": "https://t.co/viN1aB8NP2"
+            },
+            {
+              "display_url": "pic.x.com/viN1aB8NP2",
+              "end": 28,
+              "expanded_url": "https://x.com/1212s1212bs1242/status/2117175917793640828/video/1",
+              "media_key": "3_2117175906691391489",
+              "start": 5,
+              "url": "https://t.co/viN1aB8NP2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117175917793640828",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117175568206835712"
+          },
+          {
+            "media_key": "3_2117175601773924353"
+          },
+          {
+            "media_key": "13_2117175660775170048"
+          },
+          {
+            "media_key": "3_2117175906691391489"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "孤高之人 https://t.co/viN1aB8NP2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T18:27:14.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "IE",
+              "full_name": "Ireland",
+              "geo": {
+                "coordinates": [
+                  -8.0,
+                  53.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "烟鬼一条/主人@Repeta8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 7,
+                "username": "Repeta8964"
+              }
+            ]
+          }
+        },
+        "id": "1684269091849404416",
+        "is_identity_verified": false,
+        "location": "我爱你",
+        "most_recent_tweet_id": "2117175917793640828",
+        "name": "网友小黄",
+        "pinned_tweet_id": "2114002866046398968",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684269091849404416/1775462503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113615534143176704/TS3M8TMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 892,
+          "following_count": 933,
+          "like_count": 16994,
+          "listed_count": 0,
+          "media_count": 1174,
+          "tweet_count": 10554
+        },
+        "url": "",
+        "username": "1212s1212bs1242",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

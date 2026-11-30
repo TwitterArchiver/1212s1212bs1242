@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113285759717273601"
+      ],
+      "media_source_tweet_id": [
+        "2113285781087277365"
+      ]
+    },
+    "author_id": "1684269091849404416",
+    "conversation_id": "2113624062517711210",
+    "created_at": "2026-10-23T13:30:20.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T14:30:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113624062517711210"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 28,
+          "start": 17,
+          "tag": "cigarrotwt"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1887317112718270464",
+          "start": 3,
+          "username": "_sttrwbrry_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/54k2IgI4CD",
+          "end": 83,
+          "expanded_url": "https://x.com/_sttrwbrry_/status/2113285781087277365/photo/1",
+          "media_key": "3_2113285759717273601",
+          "start": 60,
+          "url": "https://t.co/54k2IgI4CD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113624062517711210",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2113285759717273601"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113285781087277365",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_sttrwbrry_: #cigarrotwt \nnotas pro novo Marlboro black https://t.co/54k2IgI4CD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3443,
+        "media_key": "3_2113285759717273601",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPmM6jW8AEVg1L.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113285759717273601"
+          ],
+          "media_source_tweet_id": [
+            "2113285781087277365"
+          ]
+        },
+        "author_id": "1684269091849404416",
+        "conversation_id": "2113624062517711210",
+        "created_at": "2026-10-23T13:30:20.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T14:30:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113624062517711210"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 17,
+              "tag": "cigarrotwt"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1887317112718270464",
+              "start": 3,
+              "username": "_sttrwbrry_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/54k2IgI4CD",
+              "end": 83,
+              "expanded_url": "https://x.com/_sttrwbrry_/status/2113285781087277365/photo/1",
+              "media_key": "3_2113285759717273601",
+              "start": 60,
+              "url": "https://t.co/54k2IgI4CD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113624062517711210",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2113285759717273601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113285781087277365",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_sttrwbrry_: #cigarrotwt \nnotas pro novo Marlboro black https://t.co/54k2IgI4CD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113285759717273601"
+          ]
+        },
+        "author_id": "1887317112718270464",
+        "conversation_id": "2113285781087277365",
+        "created_at": "2026-10-22T15:06:07.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:06:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113285781087277365"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "cigarrotwt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/54k2IgI4CD",
+              "end": 66,
+              "expanded_url": "https://x.com/_sttrwbrry_/status/2113285781087277365/photo/1",
+              "media_key": "3_2113285759717273601",
+              "start": 43,
+              "url": "https://t.co/54k2IgI4CD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113285781087277365",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2113285759717273601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 2639,
+          "like_count": 142,
+          "quote_count": 1,
+          "reply_count": 18,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "#cigarrotwt \nnotas pro novo Marlboro black https://t.co/54k2IgI4CD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T18:27:14.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "IE",
+              "full_name": "Ireland",
+              "geo": {
+                "coordinates": [
+                  -8.0,
+                  53.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "4I/烟鬼一条/主人@Repeta8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "Repeta8964"
+              }
+            ]
+          }
+        },
+        "id": "1684269091849404416",
+        "is_identity_verified": false,
+        "location": "我爱你",
+        "most_recent_tweet_id": "2113624062517711210",
+        "name": "网友小黄",
+        "pinned_tweet_id": "2101701179524976916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684269091849404416/1775462503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113615534143176704/TS3M8TMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 898,
+          "following_count": 935,
+          "like_count": 16985,
+          "listed_count": 0,
+          "media_count": 1160,
+          "tweet_count": 10533
+        },
+        "url": "",
+        "username": "1212s1212bs1242",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T01:47:42.000Z",
+        "description": "♰ barista e as vezes DJ ♰",
+        "id": "1887317112718270464",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113617869485297692",
+        "name": "camelo cravo",
+        "pinned_tweet_id": "2099293613393924130",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887317112718270464/1789012056",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084487735302111232/SgiS5ghU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 485,
+          "following_count": 236,
+          "like_count": 26117,
+          "listed_count": 0,
+          "media_count": 436,
+          "tweet_count": 4693
+        },
+        "url": "",
+        "username": "_sttrwbrry_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1684269091849404416",
+    "conversation_id": "2113922541274435890",
+    "created_at": "2026-10-24T09:16:23.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T10:16:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113922541274435890"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1678153972949942272",
+          "start": 3,
+          "username": "whorelecter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113922541274435890",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 292
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113604264681492619",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @whorelecter: Acordo fumo um cigarro\nVou pro trabalho fumando um cigarro\nAs 09h fumo um cigarro\nSaio pro almoço fumo um cigarro\nAlmoço…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684269091849404416",
+        "conversation_id": "2113922541274435890",
+        "created_at": "2026-10-24T09:16:23.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T10:16:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113922541274435890"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1678153972949942272",
+              "start": 3,
+              "username": "whorelecter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113922541274435890",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 292
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113604264681492619",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @whorelecter: Acordo fumo um cigarro\nVou pro trabalho fumando um cigarro\nAs 09h fumo um cigarro\nSaio pro almoço fumo um cigarro\nAlmoço…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1678153972949942272",
+        "conversation_id": "2113604264681492619",
+        "created_at": "2026-10-23T12:11:40.000Z",
+        "display_text_range": [
+          0,
+          270
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T13:11:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113604264681492619"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113604264681492619",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 43,
+          "impression_count": 12768,
+          "like_count": 999,
+          "quote_count": 19,
+          "reply_count": 8,
+          "retweet_count": 292
+        },
+        "reply_settings": "everyone",
+        "text": "Acordo fumo um cigarro\nVou pro trabalho fumando um cigarro\nAs 09h fumo um cigarro\nSaio pro almoço fumo um cigarro\nAlmoço \nFumo um cigarro\nAi fumo outro cigarro\nE fumo outro cigarro\nAs 15h fumo um cigarro\nSaio do trabalho e fumo um cigarro\nChego em casa e fumo um cigarro"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T18:27:14.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "IE",
+              "full_name": "Ireland",
+              "geo": {
+                "coordinates": [
+                  -8.0,
+                  53.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "4I/烟鬼一条/主人@Repeta8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "Repeta8964"
+              }
+            ]
+          }
+        },
+        "id": "1684269091849404416",
+        "is_identity_verified": false,
+        "location": "我爱你",
+        "most_recent_tweet_id": "2113922541274435890",
+        "name": "网友小黄",
+        "pinned_tweet_id": "2101701179524976916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684269091849404416/1775462503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113615534143176704/TS3M8TMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 902,
+          "following_count": 939,
+          "like_count": 16987,
+          "listed_count": 0,
+          "media_count": 1160,
+          "tweet_count": 10541
+        },
+        "url": "",
+        "username": "1212s1212bs1242",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-09T21:27:53.000Z",
+        "description": "Arquivo sir christus brasil e usuária de calcinha\n\nart account: @chenbolitos",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 76,
+                "start": 64,
+                "username": "chenbolitos"
+              }
+            ]
+          }
+        },
+        "id": "1678153972949942272",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113887532714709115",
+        "name": "debauchery",
+        "pinned_tweet_id": "2032932924576682484",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1678153972949942272/1756491922",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105821861699293184/yIt1YFhY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 948,
+          "following_count": 476,
+          "like_count": 54477,
+          "listed_count": 3,
+          "media_count": 909,
+          "tweet_count": 8233
+        },
+        "url": "",
+        "username": "whorelecter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

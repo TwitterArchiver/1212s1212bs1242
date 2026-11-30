@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113269433913204736"
+      ],
+      "media_source_tweet_id": [
+        "2113269443165884783"
+      ]
+    },
+    "author_id": "1684269091849404416",
+    "conversation_id": "2113624707732066417",
+    "created_at": "2026-10-23T13:32:54.000Z",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T14:32:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113624707732066417"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1520612353221574656",
+          "start": 3,
+          "username": "s4lticidae"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/kQskbXUPHp",
+          "end": 93,
+          "expanded_url": "https://x.com/s4lticidae/status/2113269443165884783/photo/1",
+          "media_key": "3_2113269433913204736",
+          "start": 70,
+          "url": "https://t.co/kQskbXUPHp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113624707732066417",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2113269433913204736"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1150
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113269443165884783",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @s4lticidae: sou fumante passivo pq gosto de cigarro e de dar o cu https://t.co/kQskbXUPHp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2849,
+        "media_key": "3_2113269433913204736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPXWoMWYAAP1Lb.jpg",
+        "width": 2303
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113269433913204736"
+          ],
+          "media_source_tweet_id": [
+            "2113269443165884783"
+          ]
+        },
+        "author_id": "1684269091849404416",
+        "conversation_id": "2113624707732066417",
+        "created_at": "2026-10-23T13:32:54.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T14:32:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113624707732066417"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1520612353221574656",
+              "start": 3,
+              "username": "s4lticidae"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/kQskbXUPHp",
+              "end": 93,
+              "expanded_url": "https://x.com/s4lticidae/status/2113269443165884783/photo/1",
+              "media_key": "3_2113269433913204736",
+              "start": 70,
+              "url": "https://t.co/kQskbXUPHp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113624707732066417",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2113269433913204736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1150
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113269443165884783",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @s4lticidae: sou fumante passivo pq gosto de cigarro e de dar o cu https://t.co/kQskbXUPHp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113269433913204736"
+          ]
+        },
+        "author_id": "1520612353221574656",
+        "conversation_id": "2113269443165884783",
+        "created_at": "2026-10-22T14:01:12.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T15:01:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113269443165884783"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kQskbXUPHp",
+              "end": 77,
+              "expanded_url": "https://x.com/s4lticidae/status/2113269443165884783/photo/1",
+              "media_key": "3_2113269433913204736",
+              "start": 54,
+              "url": "https://t.co/kQskbXUPHp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113269443165884783",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2113269433913204736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 451,
+          "impression_count": 74300,
+          "like_count": 11259,
+          "quote_count": 116,
+          "reply_count": 99,
+          "retweet_count": 1150
+        },
+        "reply_settings": "everyone",
+        "text": "sou fumante passivo pq gosto de cigarro e de dar o cu https://t.co/kQskbXUPHp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T18:27:14.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "IE",
+              "full_name": "Ireland",
+              "geo": {
+                "coordinates": [
+                  -8.0,
+                  53.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "4I/烟鬼一条/主人@Repeta8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "Repeta8964"
+              }
+            ]
+          }
+        },
+        "id": "1684269091849404416",
+        "is_identity_verified": false,
+        "location": "我爱你",
+        "most_recent_tweet_id": "2113624707732066417",
+        "name": "网友小黄",
+        "pinned_tweet_id": "2101701179524976916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684269091849404416/1775462503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113615534143176704/TS3M8TMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 899,
+          "following_count": 935,
+          "like_count": 16985,
+          "listed_count": 0,
+          "media_count": 1160,
+          "tweet_count": 10534
+        },
+        "url": "",
+        "username": "1212s1212bs1242",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-01T03:53:38.000Z",
+        "description": "let the world know who YOU are.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/s4lticidae?igs…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/s4lticidae?igsh=Zmx5MG03cTJydXB3",
+                "start": 0,
+                "url": "https://t.co/HkUokkHdhP"
+              }
+            ]
+          }
+        },
+        "id": "1520612353221574656",
+        "is_identity_verified": false,
+        "location": "rj",
+        "most_recent_tweet_id": "2113572480476500448",
+        "name": "tevo get$ nekromantik!",
+        "pinned_tweet_id": "2110569129383964983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1520612353221574656/1728921643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1882624456440389632/K5qTzEeP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3286,
+          "following_count": 2494,
+          "like_count": 217462,
+          "listed_count": 1,
+          "media_count": 1665,
+          "tweet_count": 69373
+        },
+        "url": "https://t.co/HkUokkHdhP",
+        "username": "s4lticidae",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

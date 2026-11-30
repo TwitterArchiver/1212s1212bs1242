@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1684269091849404416",
+    "conversation_id": "2113620791950794903",
+    "created_at": "2026-10-23T13:17:20.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T14:17:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113620791950794903"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1687621221519896578",
+          "start": 3,
+          "username": "miauisinmisery"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113620791950794903",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 993
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113147251526603193",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @miauisinmisery: fuma, drogate, bebe alcohol, vomita, deja de comer, cortate, golpeate, llora, lamentate\n\nde todos modos no te vas a sen…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684269091849404416",
+        "conversation_id": "2113620791950794903",
+        "created_at": "2026-10-23T13:17:20.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T14:17:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113620791950794903"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1687621221519896578",
+              "start": 3,
+              "username": "miauisinmisery"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113620791950794903",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 993
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113147251526603193",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @miauisinmisery: fuma, drogate, bebe alcohol, vomita, deja de comer, cortate, golpeate, llora, lamentate\n\nde todos modos no te vas a sen…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1687621221519896578",
+        "conversation_id": "2113147251526603193",
+        "created_at": "2026-10-22T05:55:39.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T06:55:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113147251526603193"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113147251526603193",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 179,
+          "impression_count": 23538,
+          "like_count": 3832,
+          "quote_count": 38,
+          "reply_count": 17,
+          "retweet_count": 993
+        },
+        "reply_settings": "everyone",
+        "text": "fuma, drogate, bebe alcohol, vomita, deja de comer, cortate, golpeate, llora, lamentate\n\nde todos modos no te vas a sentir mejor"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T18:27:14.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "IE",
+              "full_name": "Ireland",
+              "geo": {
+                "coordinates": [
+                  -8.0,
+                  53.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "4I/烟鬼一条/主人@Repeta8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "Repeta8964"
+              }
+            ]
+          }
+        },
+        "id": "1684269091849404416",
+        "is_identity_verified": false,
+        "location": "我爱你",
+        "most_recent_tweet_id": "2113620791950794903",
+        "name": "网友小黄",
+        "pinned_tweet_id": "2101701179524976916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684269091849404416/1775462503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113615534143176704/TS3M8TMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 898,
+          "following_count": 935,
+          "like_count": 16984,
+          "listed_count": 0,
+          "media_count": 1160,
+          "tweet_count": 10531
+        },
+        "url": "",
+        "username": "1212s1212bs1242",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-05T00:27:41.000Z",
+        "description": "Me suspendieron la anterior cuenta pero no me voy a rendir tan fácil\n\nminor ⚠️ | soi chico | #shedtwt #cattwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 101,
+                "start": 93,
+                "tag": "shedtwt"
+              },
+              {
+                "end": 109,
+                "start": 102,
+                "tag": "cattwt"
+              }
+            ]
+          }
+        },
+        "id": "1687621221519896578",
+        "is_identity_verified": false,
+        "location": "— he/him",
+        "most_recent_tweet_id": "2113471769189208533",
+        "name": "Miau 🧩 / odio x",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1687621221519896578/1791846534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110120828473921538/fGAD9ad7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 187,
+          "following_count": 124,
+          "like_count": 4787,
+          "listed_count": 1,
+          "media_count": 53,
+          "tweet_count": 641
+        },
+        "url": "",
+        "username": "miauisinmisery",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
